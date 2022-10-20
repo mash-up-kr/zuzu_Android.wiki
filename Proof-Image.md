@@ -12,3 +12,4 @@
 ![14 Prove](https://user-images.githubusercontent.com/62296097/196867217-399331c6-364b-415d-b6ab-a13cc7b38ef2.png)
 ![13 Prove](https://user-images.githubusercontent.com/62296097/196867219-38db208a-cc27-412b-84ac-e4455af1858b.png)
 ![12 Prove](https://user-images.githubusercontent.com/62296097/196867221-960e3d1b-df4b-4847-884d-e7fde54b0d63.jpg)
+<img width="847" alt="스크린샷 2022-10-20 오후 3 06 07" src="https://user-images.githubusercontent.com/62296097/196868897-e91821da-0adb-49ad-87bf-eb3643de27af.png">
